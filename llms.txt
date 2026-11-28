@@ -1,0 +1,23 @@
+# Son of Anton (SoA-Prod)
+
+> Son of Anton (SoA-Prod) is a sci-fi terminal emulator for AI coding sessions plus a phone companion, shipped together in one monorepo. The desktop app is an Electron 28 fork of eDEX-UI (TRON-style HUD) that runs Claude Code in node-pty tabs with live token/context, active-agent and todo widgets, per-tab status dots, agent permission modes, voice input and a prompt composer. The mobile app is a no-build PWA that pairs to the desktop by QR code over LAN (HTTP + WebSocket on port 7330+) and mirrors and controls the active terminal session from a phone.
+
+- What it is: desktop terminal emulator (Electron) + mobile companion web app (PWA) for Claude Code sessions
+- Stack: Electron 28, node-pty, xterm.js, Node.js >= 18, vanilla ES modules PWA with service worker, WebSocket bridge, electron-updater
+- Platforms: signed macOS DMGs (Apple Silicon and Intel) on GitHub Releases; Linux and Windows build from source
+- Install from source: npm run install:all && npm start
+- License: GPL-3.0 (fork of eDEX-UI v2.2.8)
+
+## Docs
+- [README](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/README.md): overview, install, desktop and mobile features, pairing flow, wire protocol, repo layout
+- [Desktop README](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/desktop/README.md): full desktop feature list and keyboard shortcuts
+- [Quickstart](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/desktop/docs/QUICKSTART.md): first run and setup
+- [Mobile bridge](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/desktop/docs/MOBILE_BRIDGE.md): how the desktop serves and talks to the phone
+- [Mobile README](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/mobile/README.md): the PWA and its WebSocket protocol
+
+## Optional
+- [macOS setup](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/desktop/docs/MACOS_SETUP.md): macOS-specific setup notes
+- [Known issues](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/desktop/docs/ISSUES.md)
+- [Mobile app entry](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/mobile/dist/app.js): PWA client logic
+- [Root package.json](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/package.json): install, start and build scripts
+- [Release workflow](https://github.com/SimonSaysGiveMeSmile/SoA-Prod/blob/main/.github/workflows/release-mac.yml): macOS release CI

@@ -16,8 +16,10 @@
 </p>
 
 <p align="center">
-  <img alt="Screenshot" src="desktop/media/screenshot.png" width="820">
+  <img alt="Son of Anton desktop app: a TRON-style sci-fi terminal emulator running a Claude Code session, with system monitor, active agents and tasks panels" src="desktop/media/screenshot.png" width="820">
 </p>
+
+Son of Anton (SoA-Prod) is a sci-fi desktop terminal emulator (an Electron fork of eDEX-UI) that runs Claude Code and other AI coding sessions with voice input, live agent widgets and a phone companion PWA that mirrors the terminal, for developers who want to keep coding from their phone.
 
 ---
 
